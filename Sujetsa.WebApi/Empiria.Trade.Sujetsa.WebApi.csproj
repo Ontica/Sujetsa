@@ -59,6 +59,7 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\central\Central.WebApi\Empiria.Central.WebApi.csproj" />
+    <ProjectReference Include="..\..\financial.management\Billing\WebApi\Empiria.Billing.WebApi.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="System.Net.Http" />
